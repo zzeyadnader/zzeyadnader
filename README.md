@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi ,I'm Zeyad Nader<br><br>I'm a second-year Information Technology student with a strong passion for software development. I enjoy building real-world applications and continuously improving my technical skills.<br><br>I have experience working with:<br>Flutter & Dart, Java, C++, Python<br><br>I'm interested in:<br>Mobile Applications and Desktop Applications development<br><br>Some of my projects include:<br>- To-Do List App: Helps manage daily tasks efficiently<br>- Meeting Management System: A system designed for the Ministry of Agriculture to help secretaries manage meetings for managers<br>- College System (SIS)<br>- Currently working on "AbleLink", an application aimed at helping people with disabilities<br><br>My current goals:<br>- Improve my development skills<br>- Gain real-world experience through internships<br>- Build impactful and useful applications<br><br>I’m also interested in learning:<br>Video editing, motion graphics, and game development<br><br>Soft skills:<br>- Teamwork<br>- Problem-solving<br>- Fast learner
 
 
